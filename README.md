@@ -220,14 +220,17 @@ git commit -m "describe your changes in quotes"
 git push -u origin main
 ```
 
-## Project Personalization
+## Run Personalization Project
 
-The example project was modified twice for personalizations. First a technical modification was created make sure the code could be changed and still run correctly. Then I applied the techniques to a different dataset. Documentation of these steps can be found in the workflow_d_e_README.md file in the docs folder. I link is found below under the links heading.
+From a VS Code terminal in the project root:
 
-## Developer Notes
+```shell
+uv run python -m nlp.pipeline_web_html_hummel
+```
 
-- Use the **UP ARROW** and **DOWN ARROW** in the terminal to scroll through past commands.
-- Use `CTRL+f` to find (and replace) text within a file.
+Documentation of personalization
+
+- [Part D & E README Documentation](/docs/workflow_d_e_README.md)
 
 ## Developer Tools
 
